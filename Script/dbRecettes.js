@@ -18,7 +18,6 @@ export function searchRecipes(query) {
         { name: "Cookies Deluxe", url: "Pages/Patisseries.html", anchor: "cookies_deluxe"},
         { name: "Boeuf lok lak", url: "Pages/PlatsViande.html", anchor: "loklak" },
         { name: "Nouilles sautées au boeuf", url: "Pages/PlatsViande.html", anchor: "nouillesBoeuf"},
-        { name: "Poulet mariné au citron", url: "Pages/PlatsViande.html", anchor: "pouletCitron"},
         { name: "Poulet grillé à la thaï", url: "Pages/PlatsViande.html", anchor: "pouletThai"},
         { name: "Chirashi au poulet", url: "Pages/PlatsViande.html", anchor: "chirashiPoulet"},
         { name: "Bun's jambon fromage", url: "Pages/PlatsViande.html", anchor: "bunsJambon"},
