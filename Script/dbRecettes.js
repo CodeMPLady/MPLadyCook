@@ -24,6 +24,7 @@ export function searchRecipes(query) {
         { name: "Pavés de saumon", url: "Pages/PlatsMer.html", anchor: "pavesSaumon"},
         { name: "Makis", url: "Pages/PlatsMer.html", anchor: "makis"},
         { name: "Pâte à pizza", url: "Pages/Bases.html", anchor: "patePizza" },
+        { name: "Pain de mie", url: "Pages/Bases.html", anchor: "painMie" },
         { name: "Riz japonais", url: "Pages/Bases.html", anchor: "BigTitleRiz"},
         { name: "Pâte brisée", url: "Pages/Bases.html", anchor: "pateBrisee"},
         { name: "Tortillas", url: "Pages/Bases.html", anchor: "tortillas"},
