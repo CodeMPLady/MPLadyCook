@@ -81,7 +81,7 @@ let BigTxtCakeCitron = "Un cake ultra-moelleux au bon goût de citron pour des p
 let SmallTxtCakeCitron = "Un nuage citronné pour une dose de fraîcheur";
 
 let IDGateauChocDeluxe = "IDGateauChocDeluxe";
-let BigTxtGateauChocDeluxe = "Une douceur chocolatée et aérienne, parfaite pour tous les moments de gourmandise !";
+let BigTxtGateauChocDeluxe = "Une douceur chocolatée et aérienne, parfaite pour tous les moments de gourmanduse !";
 let SmallTxtGateauChocDeluxe = "Un classique chocolaté au moelleux irrésistible !";
 
 
