@@ -15,6 +15,7 @@ let activateurCookiesDeluxe = true;
 let activateurCookiesAvoine = true;
 let activateurCakeCitron = true;
 let activateurGateauChocDeluxe = true;
+let activateurCrinklesChoco = true;
 
 let IDGateauChoc = "IDGateauChoc";
 let BigTxtChoc = "Un gâteau classique et polyvalent qui se marie très bien avec de la chantilly maison";
@@ -81,8 +82,12 @@ let BigTxtCakeCitron = "Un cake ultra-moelleux au bon goût de citron pour des p
 let SmallTxtCakeCitron = "Un nuage citronné pour une dose de fraîcheur";
 
 let IDGateauChocDeluxe = "IDGateauChocDeluxe";
-let BigTxtGateauChocDeluxe = "Une douceur chocolatée et aérienne, parfaite pour tous les moments de gourmanduse !";
+let BigTxtGateauChocDeluxe = "Une douceur chocolatée et aérienne, parfaite pour tous les moments de gourmandise !";
 let SmallTxtGateauChocDeluxe = "Un classique chocolaté au moelleux irrésistible !";
+
+let IDCrinklesChoco = "IDCrinklesChoco";
+let BigTxtCrinklesChoco = "Une explosion de chocolat dans un petit biscuit à la texture délicieusement tendre !";
+let SmallTxtCrinklesChoco = "Une petite gourmandise chocolatée, aussi belle que savoureuse !";
 
 
 function genererBalise(IDdiv, BigTxt, Smalltxt, activateur) {
@@ -118,6 +123,7 @@ window.onload = function () {
     genererBalise(IDCookiesAvoine, BigTxtCookiesAvoine, SmallTxtCookiesAvoine, activateurCookiesAvoine);
     genererBalise(IDCakeCitron, BigTxtCakeCitron, SmallTxtCakeCitron, activateurCakeCitron);
     genererBalise(IDGateauChocDeluxe, BigTxtGateauChocDeluxe, SmallTxtGateauChocDeluxe, activateurGateauChocDeluxe);
+    genererBalise(IDCrinklesChoco, BigTxtCrinklesChoco, SmallTxtCrinklesChoco, activateurCrinklesChoco);
 };
 
 window.onresize = function () {
@@ -138,6 +144,7 @@ window.onresize = function () {
     let parentElement15 = document.getElementById(IDCookiesAvoine);
     let parentElement16 = document.getElementById(IDCakeCitron);
     let parentElement17 = document.getElementById(IDGateauChocDeluxe);
+    let parentElement18 = document.getElementById(IDCrinklesChoco);
 
     parentElement1.innerHTML = "";
     parentElement2.innerHTML = "";
@@ -156,6 +163,7 @@ window.onresize = function () {
     parentElement15.innerHTML = "";
     parentElement16.innerHTML = "";
     parentElement17.innerHTML = "";
+    parentElement18.innerHTML = "";
 
     activateurGatChoc = true;
     activateurCookie = true;
@@ -174,6 +182,7 @@ window.onresize = function () {
     activateurCookiesAvoine = true;
     activateurCakeCitron = true;
     activateurGateauChocDeluxe = true;
+    activateurCrinklesChoco = true;
 
     genererBalise(IDGateauChoc, BigTxtChoc, SmallTxtChoc, activateurGatChoc);
     genererBalise(IDCookies, BigTxtCookies, SmalltxtCookies, activateurCookie);
@@ -192,4 +201,5 @@ window.onresize = function () {
     genererBalise(IDCookiesAvoine, BigTxtCookiesAvoine, SmallTxtCookiesAvoine, activateurCookiesAvoine);
     genererBalise(IDCakeCitron, BigTxtCakeCitron, SmallTxtCakeCitron, activateurCakeCitron);
     genererBalise(IDGateauChocDeluxe, BigTxtGateauChocDeluxe, SmallTxtGateauChocDeluxe, activateurGateauChocDeluxe);
+    genererBalise(IDCrinklesChoco, BigTxtCrinklesChoco, SmallTxtCrinklesChoco, activateurCrinklesChoco);
 };

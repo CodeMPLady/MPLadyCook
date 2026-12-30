@@ -33,7 +33,6 @@ export function searchRecipes(query) {
         { name: "Sauce yakiniku", url: "Pages/Bases.html", anchor: "yakiniku"},
         { name: "Fond de volaille", url: "Pages/Bases.html", anchor: "fond_volaille"},
         { name: "Poulet rôti", url: "Pages/PlatsViande.html", anchor: "pouletRoti"},
-        { name: "Herbes de Provence", url: "Pages/Bases.html", anchor:"herbesPro"},
         { name: "Sauce lok lak", url: "Pages/Bases.html", anchor: "sauceLoklak"},
         { name: "Chantilly", url: "Pages/Bases.html", anchor: "chantilly"},
         { name: "Pains burgers", url: "Pages/Bases.html", anchor: "painBurger"},
@@ -46,7 +45,8 @@ export function searchRecipes(query) {
         { name: "Crevettes persillade", url: "Pages/PlatsMer.html", anchor: "crevette_persillade"},
         { name: "Gâteau au chocolat Deluxe", url: "Pages/Patisseries.html", anchor: "gateau_chocolat_deluxe"},
         { name: "Cake au citron", url: "Pages/Patisseries.html", anchor: "cake_citron"},
-        { name: "Cookies aux flocons d'avoine", url: "Pages/Patisseries.html", anchor: "cookies_avoine"}
+        { name: "Cookies aux flocons d'avoine", url: "Pages/Patisseries.html", anchor: "cookies_avoine"},
+        { name: "Cookies crinkles au chocolat", url: "Pages/Patisseries.html", anchor: "crinkles_choco"}
     ];
 
     return recipes.filter(function (recipe) {
