@@ -12,6 +12,9 @@ let activateurBiscuits = true;
 let activateurNougat = true;
 let activateurGatYaourt = true;
 let activateurCookiesDeluxe = true;
+let activateurCookiesAvoine = true;
+let activateurCakeCitron = true;
+let activateurGateauChocDeluxe = true;
 
 let IDGateauChoc = "IDGateauChoc";
 let BigTxtChoc = "Un gâteau classique et polyvalent qui se marie très bien avec de la chantilly maison";
@@ -69,6 +72,17 @@ let IDCookiesDeluxe = "IDCookiesDeluxe";
 let BigTxtCookiesDeluxe = "Des cookies extra riches et fondants quand les cookies classiques ne suffisent plus !";
 let SmallTxtCookiesDeluxe = "Des cookies extra riches et fondants pour les extra gourmands !";
 
+let IDCookiesAvoine = "IDCookiesAvoine";
+let BigTxtCookiesAvoine = "Des cookies sains pour continuer à profiter d'un délice sucré sans aucune culpabilité !";
+let SmallTxtCookiesAvoine = "Les cookies parfaits pour déguster un délice sucré sans culpabiliser !";
+
+let IDCakeCitron = "IDCakeCitron";
+let BigTxtCakeCitron = "Un cake ultra-moelleux au bon goût de citron pour des pauses tout en fraîcheur !";
+let SmallTxtCakeCitron = "Un nuage citronné pour une dose de fraîcheur";
+
+let IDGateauChocDeluxe = "IDGateauChocDeluxe";
+let BigTxtGateauChocDeluxe = "Une douceur chocolatée et aérienne, parfaite pour tous les moments de gourmandise !";
+let SmallTxtGateauChocDeluxe = "Un classique chocolaté au moelleux irrésistible !";
 
 
 function genererBalise(IDdiv, BigTxt, Smalltxt, activateur) {
@@ -101,6 +115,9 @@ window.onload = function () {
     genererBalise(IDNougat, BigTxtNougat, SmallTxtNougat, activateurNougat);
     genererBalise(IDGateauYaourt, BigTxtGateauYaourt, SmallTxtGateauYaourt, activateurGatYaourt);
     genererBalise(IDCookiesDeluxe, BigTxtCookiesDeluxe, SmallTxtCookiesDeluxe, activateurCookiesDeluxe);
+    genererBalise(IDCookiesAvoine, BigTxtCookiesAvoine, SmallTxtCookiesAvoine, activateurCookiesAvoine);
+    genererBalise(IDCakeCitron, BigTxtCakeCitron, SmallTxtCakeCitron, activateurCakeCitron);
+    genererBalise(IDGateauChocDeluxe, BigTxtGateauChocDeluxe, SmallTxtGateauChocDeluxe, activateurGateauChocDeluxe);
 };
 
 window.onresize = function () {
@@ -118,6 +135,9 @@ window.onresize = function () {
     let parentElement12 = document.getElementById(IDNougat);
     let parentElement13 = document.getElementById(IDGateauYaourt);
     let parentElement14 = document.getElementById(IDCookiesDeluxe);
+    let parentElement15 = document.getElementById(IDCookiesAvoine);
+    let parentElement16 = document.getElementById(IDCakeCitron);
+    let parentElement17 = document.getElementById(IDGateauChocDeluxe);
 
     parentElement1.innerHTML = "";
     parentElement2.innerHTML = "";
@@ -133,6 +153,9 @@ window.onresize = function () {
     parentElement12.innerHTML = "";
     parentElement13.innerHTML = "";
     parentElement14.innerHTML = "";
+    parentElement15.innerHTML = "";
+    parentElement16.innerHTML = "";
+    parentElement17.innerHTML = "";
 
     activateurGatChoc = true;
     activateurCookie = true;
@@ -148,6 +171,9 @@ window.onresize = function () {
     activateurNougat = true;
     activateurGatYaourt = true;
     activateurCookiesDeluxe = true;
+    activateurCookiesAvoine = true;
+    activateurCakeCitron = true;
+    activateurGateauChocDeluxe = true;
 
     genererBalise(IDGateauChoc, BigTxtChoc, SmallTxtChoc, activateurGatChoc);
     genererBalise(IDCookies, BigTxtCookies, SmalltxtCookies, activateurCookie);
@@ -163,4 +189,7 @@ window.onresize = function () {
     genererBalise(IDNougat, BigTxtNougat, SmallTxtNougat, activateurNougat);
     genererBalise(IDGateauYaourt, BigTxtGateauYaourt, SmallTxtGateauYaourt, activateurGatYaourt);
     genererBalise(IDCookiesDeluxe, BigTxtCookiesDeluxe, SmallTxtCookiesDeluxe, activateurCookiesDeluxe);
+    genererBalise(IDCookiesAvoine, BigTxtCookiesAvoine, SmallTxtCookiesAvoine, activateurCookiesAvoine);
+    genererBalise(IDCakeCitron, BigTxtCakeCitron, SmallTxtCakeCitron, activateurCakeCitron);
+    genererBalise(IDGateauChocDeluxe, BigTxtGateauChocDeluxe, SmallTxtGateauChocDeluxe, activateurGateauChocDeluxe);
 };

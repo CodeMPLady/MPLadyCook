@@ -43,7 +43,10 @@ export function searchRecipes(query) {
         { name: "Onigiri", url: "Pages/PlatsClassiques.html", anchor: "onigiri"},
         { name: "Croquettes de patates", url: "Pages/PlatsClassiques.html", anchor: "croquettes"},
         { name: "Quiche jambon épinards", url: "Pages/PlatsClassiques.html", anchor: "quicheJambonEpinards"},
-        { name: "Crevettes persillade", url: "Pages/PlatsMer.html", anchor: "crevette_persillade"}
+        { name: "Crevettes persillade", url: "Pages/PlatsMer.html", anchor: "crevette_persillade"},
+        { name: "Gâteau au chocolat Deluxe", url: "Pages/Patisseries.html", anchor: "gateau_chocolat_deluxe"},
+        { name: "Cake au citron", url: "Pages/Patisseries.html", anchor: "cake_citron"},
+        { name: "Cookies aux flocons d'avoine", url: "Pages/Patisseries.html", anchor: "cookies_avoine"}
     ];
 
     return recipes.filter(function (recipe) {
